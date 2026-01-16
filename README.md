@@ -48,5 +48,5 @@ Complete Oracle SQL practice file with all major concepts.
 ## 👩‍💻 Author
 
 Shivani Padhariya  
-BCA Student | Aspiring AI / Backend Engineer  
-GitHub Portfolio Project
+
+
